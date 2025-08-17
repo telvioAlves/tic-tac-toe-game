@@ -54,14 +54,14 @@ def definirJogadores():
 
     nome_provisorio = input("\nInsira o nome do(a) jogador(a) 1:\n")
     
-    simbolo_provisorio = int(input(f"\n{nome_provisorio}, você deseja jogar com que símbolo? Informe apenas 1 ou 2:\n"
-                                "1: X    2: O\n"))
+    simbolo_provisorio = input(f"\n{nome_provisorio}, você deseja jogar com que símbolo? Informe apenas 1 ou 2:\n"
+                                "1: X    2: O\n")
 
-    while simbolo_provisorio != 1 and simbolo_provisorio != 2:
-        simbolo_provisorio = int(input("\nPor favor, insira apenas 1 ou 2:\n"
-                                "1: X    2: O\n\n"))
+    while simbolo_provisorio != "1" and simbolo_provisorio != "2":
+        simbolo_provisorio = input("\nPor favor, insira apenas 1 ou 2:\n"
+                                "1: X    2: O\n\n")
         
-    if simbolo_provisorio == 1:    
+    if simbolo_provisorio == "1":    
         simbolo_provisorio = "X"
     else:
         simbolo_provisorio = "O"
